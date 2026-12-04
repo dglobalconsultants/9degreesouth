@@ -32,6 +32,7 @@
       --badge-text: #27272a;
       --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.05);
       --shadow-md: 0 10px 25px -5px rgba(24, 24, 27, 0.08), 0 4px 10px -4px rgba(24, 24, 27, 0.04);
+	  --bg-cta: #0A192F;
     }
     html { scroll-behavior: smooth; }
     body {
@@ -41,6 +42,9 @@
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
+	
+	
+	
 	html {
     scroll-behavior: smooth;
   }
@@ -57,14 +61,7 @@
     .container { max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; }
 
     /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
+    
     .nav-bar {
       display: flex;
       align-items: center;
@@ -85,42 +82,9 @@
       justify-content: center;
       letter-spacing: -0.02em;
     }
-    .brand-text strong {
-      display: block;
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.1;
-      letter-spacing: -0.01em;
-    }
     
-    .nav-links { display: flex; align-items: center; gap: 1.75rem; font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
-    .nav-links a:hover, .nav-links a.active { color: var(--text); font-weight: 600; }
-    .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0.62rem 1.2rem;
-      border-radius: 6px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.16s ease;
-      border: 1px solid transparent;
-    }
-    .btn-outline { border-color: var(--border-strong); color: var(--text); background: #ffffff; }
-    .btn-outline:hover { border-color: var(--primary); background: var(--bg-soft); }
-    .btn-primary { background: var(--primary); color: #ffffff; }
-    .btn-primary:hover { background: var(--primary-hover); }
-    .btn-subtle { background: var(--bg-soft); color: var(--text); border-color: var(--border); }
-    .btn-subtle:hover { background: var(--bg-muted); }
-    .btn-lg { padding: 0.88rem 1.65rem; font-size: 0.96rem; border-radius: 8px; }
-    .mobile-toggle { display: none; background: #ffffff; border: 1px solid var(--border-strong); border-radius: 6px; padding: 0.45rem 0.65rem; font-size: 1.15rem; cursor: pointer; color: var(--text); }
-    .mobile-drawer { display: none; padding: 1rem 1.25rem 1.4rem; border-top: 1px solid var(--border); background: #ffffff; }
-    .mobile-drawer.open { display: block; }
-    .mobile-drawer a { display: block; padding: 0.65rem 0; font-weight: 500; color: var(--text-muted); border-bottom: 1px solid var(--bg-soft); }
-    .mobile-drawer .btn { width: 100%; margin-top: 0.9rem; }
+    
+    
 
     /* Hero */
     .hero {
@@ -228,7 +192,7 @@
       gap: 1rem;
     }
     .tag-row { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
-    .tag { font-size: 0.72rem; font-weight: 700; padding: 0.28rem 0.65rem; border-radius: 4px; letter-spacing: 0.06em; text-transform: uppercase; background: var(--bg-soft); border: 1px solid var(--border); color: var(--text); }
+    .tag { font-size: 0.72rem; font-weight: 700; padding: 0.28rem 0.65rem; border-radius: 4px; letter-spacing: 0.06em; text-transform: uppercase; background: #0A192F; border: 1px solid var(--border); color: #ffffff; }
     .duration { font-size: 0.8rem; font-weight: 600; color: var(--text-light); }
     .spec-list { list-style: none; margin-top: 1.35rem; padding-top: 1.35rem; border-top: 1px solid var(--border); display: grid; gap: 0.75rem; font-size: 0.91rem; color: var(--text-muted); }
     .spec-list li { display: flex; gap: 0.6rem; align-items: flex-start; }
@@ -312,145 +276,171 @@
       .mini-grid { grid-template-columns: 1fr; }
     }
 	
-	.brand-text span { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; margin-top: 2px; }
-  .brand-text strong { display: block; font-size: 1.5rem; font-weight: 800; letter-spacing: 0.02em; color: #0A192F; line-height: 1.5; }
-  .brand-text strong span { display: inline; font-size: 1.25rem; letter-spacing: 0.02em; line-height: 1; color: #0A192F;}
-  
+	.brand-text span { display: block; font-size: 0.5rem;  letter-spacing: 0.12em; text-transform: uppercase; margin-top: -5px; }
   footer { background: #0A192F; color: #e4e4e7; padding: 3.25rem 0 2.5rem; font-size: 0.88rem; }
   .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.25rem; }
   .foot-links { display: flex; flex-wrap: wrap; gap: 1.5rem; font-weight: 500; }
   .foot-links a:hover { color:  #e4e4e7; }
-  .legal-note { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid  #e4e4e7; font-size: 0.8rem; color:  #e4e4e7; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
+  .legal-note { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid  #e4e4e7; font-size: 0.8rem;  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
   .container { max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; }
 </style>
 </head>
-<body>
+<body class="font-sans overflow-x-hidden text-gray-800 overflow-x-hidden">
 
-  <!-- NAVBAR -->
-  <header class="fixed top-0 left-0 w-full z-50 border-b border-white/5 bg-[#ffffff] backdrop-blur-xl">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="h-20 flex items-center justify-between">
+ <nav class="w-full bg-white shadow-sm fixed top-0 left-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
 
-        <div>	     
-			
-		<div class="flex items-baseline  leading-none brand-text">
-				<a href="./index.html">
-				<strong>9° South <span> | Labs</span></strong>
-				<span class="text-black/50 uppercase">Explore &bull; Experience &bull; Evolve</span>
-				</a>
-			
+      <!-- Logo -->
+      <div class="text-xl text-[#0A192F] font-semibold tracking-wide brand-text">
+         <a href="./index.html"> 9° South<span class="text-black/50">Experience-led Learning Partner</span></a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center space-x-10">
+
+	<!-- DMC -->
+		<a href="./index.html" class="block py-2 text-gray-800 font-medium">
+        Home
+		</a>
 		
-      </a>
-			</div>
-			
+        <!-- Experiences Dropdown -->
+        <div class="relative group">
+          <button class="flex items-center gap-2 font-medium text-gray-800 hover:text-black transition">
+            Experiences
+			<svg class="w-4 h-4 transform transition-transform duration-200 group-hover:rotate-180"
+       fill="none" stroke="currentColor" stroke-width="2"
+       viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+  </svg>
+          </button>
+
+          <!-- Dropdown -->
+          <div class="absolute left-0 mt-4 w-72 bg-white shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+
+            <div class="p-4 space-y-4">
+
+             <a href="./labs.html" class="block p-3 rounded-lg hover:bg-gray-50 transition">
+                <p class="font-medium text-gray-900">Live Labs</p>
+                <p class="text-sm text-gray-500">Explore from routine</p>
+              </a>
+
+              <a href="./immersions.html" class="block p-3 rounded-lg hover:bg-gray-50 transition">
+                <p class="font-medium text-gray-900">Immersions</p>
+                <p class="text-sm text-gray-500">Experience your rhythm </p>
+              </a>
+
+              <a href="./retreats.html" class="block p-3 rounded-lg hover:bg-gray-50 transition">
+                <p class="font-medium text-gray-900">Retreats</p>
+                <p class="text-sm text-gray-500">Evolve your perspective </p>
+              </a>
+
+            </div>
+          </div>
         </div>
 
-		
-        <nav class="hidden md:flex items-center gap-10 text-medium	">
-		  <a href="./index.html" class="hover:underline transition">Home</a>
-          <a href="./labs.html" class="transition font-semibold text-[#0A192F] px-3 py-1.5 rounded-md">Labs</a>
-		  <a href="./immersions.html" class="hover:underline transition">Immersions</a>
-		  <a href="./retreats.html" class="hover:underline transition">Retreats</a>
-		   <a href="./blogs.html" class="hover:underline transition">Blogs</a>
-		  </nav>
-		  
-		<!-- Contact / CTA   --> 
-        <button class="hidden md:block px-5 py-2.5 rounded-full  bg-[#0A192F] hover:bg-black/30 transition text-sm text-white" type="button" onclick="openModal1()">
-          Contact
-        </button>
-	
-		
-	  
-		 <!-- Mobile Menu Button -->
+        <!-- DMC 
+        <a href="./blogs.html" class="font-medium text-gray-700 hover:text-black transition">
+          Blogs
+        </a>-->
+
+        <!-- Contact / CTA -->
+        
+      <button type="button" onclick="openModal1()" class="block text-center px-4 py-2 bg-black text-white rounded-full hover:opacity-80 transition">
+        Contact Us
+      </button>
+
+      </div>
+
+      <!-- Mobile Menu Button -->
       <div class="md:hidden">
-        <button id="menu-btn" class="text-white-800 focus:outline-none">
+        <button id="menu-btn" class="text-gray-800 focus:outline-none">
           ☰
         </button>
       </div>
-	  
-      </div>
+
     </div>
-	
-	<!-- Mobile Menu -->
+  </div>
+
+  <!-- Mobile Menu -->
   <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white shadow-md">
 
     <div class="space-y-4 mt-4">
 
-	  <!-- Home -->
-      <a href="./index.html" class="block py-2 text-gray-800 font-semibold">
+		<!-- DMC -->
+		<a href="./index.html" class="block py-2 text-gray-800">
         Home
-      </a>
-	  
-       <div>
-	  		  
-		  <a href="./labs.html" class="block py-2 text-gray-700 text-sm">Labs</a>
-		  <a href="./immersions.html" class="block py-2 text-gray-700 text-sm">Immersions</a>
-		  <a href="./retreats.html" class="block py-2 text-gray-700 text-sm">Retreats</a>
-		  <a href="./blogs.html" class="block py-2 text-gray-700 text-sm">Blogs</a>	  
-	</div>
-																																									
+		</a>
+      <!-- Experiences -->
+      <div>
+        <p class="font-semibold text-gray-900 mb-2">Offerings</p>
 
+         <a href="./labs.html" class="block py-2 text-gray-700">Live Labs</a>
+        <a href="./immersions.html" class="block py-2 text-gray-700">Immersions</a>
+        <a href="./retreats.html" class="block py-2 text-gray-700">Retreats</a>
+      </div>
+
+      <!-- DMC
+      <a href="./blogs" class="block py-2 text-gray-800 font-medium">
+        Blogs
+      </a> -->
 
       <!-- Contact / CTA -->
         
-      <button type="button" onclick="openModal1()" class="block px-4 py-2 bg-black text-white rounded-full hover:opacity-80 transition">
-        Connect
+      <button type="button" onclick="openModal1()" class="block text-center px-4 py-2 bg-black text-white rounded-full hover:opacity-80 transition">
+        Contact Us
       </button>
 
     </div>
   </div>
-  
-  
-  </header>
+</nav>
 
-  <main>
-    <section class="hero compact">
-      <div class="container">
-        
-        <h1 class="text-5xl md:text-7xl leading-[1.05] font-semibold tracking-tight mb-10 text-white">
-          Hands-On Live Labs for Industry Readiness
-          
-        </h1>
+<script src="https://unpkg.com/lucide@latest"></script>
+  
+ 
 
-        <p class="text-lg md:text-xl text-white leading-relaxed max-w-2xl mb-10">  
-		  Moving learners from passive textbook theory to real-world execution across Applied Cybersecurity, Advanced Mechanics, AR/VR Design, and Enterprise Analytics.
-		  
-        </p>
-		 
-		
-		<div class="mt-6 flex flex-col text-center sm:flex-row gap-4 items-center justify-center w-full px-4">
-  <a href="https://wa.me/919566358805?text=Hi%209%20Degree%20South%20Retreats,%20we%20would%20like%20to%20plan%20a%20retreat%20or%20team%20offsite." target="_blank" rel="noopener" class="btn btn-outline btn-lg">Book Your Lab</a>
-</div>
+<section class="py-20 overflow-hidden relative">
+
+  
+
 	
-      </div>
-	  
+	<div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-16">
+	
+	<!-- HERO -->
+    <div class="max-w-4xl mb-20">
 
-    </section>
-
-
-
-<section class="py-20 bg-soft">
-
-    <div class="max-w-5xl mx-auto px-6 text-center">
-
-      <p class="uppercase tracking-[0.2em] text-sm text-black/40 mb-5">
+      <p class="uppercase tracking-[0.22em] text-sm text-[#888888] mb-6">
         Core Lab Verticals
       </p>
-<h2 class="text-4xl md:text-6xl leading-[1.05] tracking-tight font-semibold text-black mb-8">
 
-      Industry-Driven <span class="text-[#777777]">Live Labs</span>
-     
-    </h2>
-      <p class="text-lg text-black/60 max-w-2xl mx-auto mb-10">
-          Delivered on-campus inside partner institution labs or in capped 15-seat practitioner cohorts.
-        </p>
+      <h1 class="text-4xl md:text-6xl leading-[1.05] tracking-tight font-semibold text-[#111111] mb-8">
+
+Hands-On Live Labs<span class="block text-[#777777]">
+for Industry Readiness</span>
+
+      </h1>
+
+      <p class="text-lg md:text-xl leading-relaxed text-[#666666] max-w-4xl">
+
+       Moving learners from passive textbook theory to real-world execution across Applied Cybersecurity, 
+	   Advanced Mechanics, AR/VR Design, and Enterprise Analytics.
+      </p>
+
+    </div>
 	
 	<div id="details" class="grid-2 text-left">
+	
           <article class="card div-card">
+		  <div class="relative overflow-hidden h-[280px]">
+				<img
+					src="https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg"
+					class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+				/>
+			</div>
             <div class="div-body">
               <div class="tag-row">
-                <span class="tag">Track 01 &bull; Cyber Range</span>
-                <span class="duration">3-Day / 30-Hr VAC</span>
+                <span class="tag">Cyber Range</span>
+                <span class="duration">30-Hr VAC</span>
               </div>
               <h3>Applied Cybersecurity &amp; Cloud Defense</h3>
               <p>Live blue-team and red-team simulation exercises where learners detect, contain, and remediate active network and web vulnerabilities.</p>
@@ -459,17 +449,23 @@
                 <li><span class="check">&#10003;</span><span><strong>Outcome:</strong> Graded Incident-Response Report &amp; GitHub Security Portfolio.</span></li>
               </ul>
             </div>
-            <div class="div-foot">
+           <!-- <div class="div-foot">
               <span style="font-size: 0.82rem; font-weight: 600;">BCA, B.Sc. CS, IT, ECE &amp; Engineers</span>
               <a href="https://wa.me/919566358805?text=Hi%209%20Degree%20South%20Labs,%20please%20share%20the%20Applied%20Cybersecurity%20syllabus." target="_blank" rel="noopener" class="btn btn-primary">Request Syllabus</a>
-            </div>
+            </div>-->
           </article>
 
           <article class="card div-card">
+		  <div class="relative overflow-hidden h-[280px]">
+				<img
+					src="https://images.pexels.com/photos/9242846/pexels-photo-9242846.jpeg"
+					class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+				/>
+			</div>
             <div class="div-body">
               <div class="tag-row">
-                <span class="tag">Track 02 &bull; Industrial Testbed</span>
-                <span class="duration">3-Day / 30-Hr VAC</span>
+                <span class="tag">Industrial Testbed</span>
+                <span class="duration">40-Hr VAC</span>
               </div>
               <h3>Advanced Mechanics, EV &amp; Automation</h3>
               <p>Floor-level diagnostics and prototyping with modern electromechanical systems, EV powertrains, and industrial automation rigs.</p>
@@ -478,17 +474,23 @@
                 <li><span class="check">&#10003;</span><span><strong>Outcome:</strong> Live Fault-Troubleshooting Challenge &amp; Engineer Sign-Off.</span></li>
               </ul>
             </div>
-            <div class="div-foot">
+            <!--<div class="div-foot">
               <span style="font-size: 0.82rem; font-weight: 600;">Mech, EEE, Mechatronics &amp; Physics</span>
               <a href="https://wa.me/919566358805?text=Hi%209%20Degree%20South%20Labs,%20please%20share%20the%20Advanced%20Mechanics%20syllabus." target="_blank" rel="noopener" class="btn btn-primary">Request Syllabus</a>
-            </div>
+            </div>-->
           </article>
 
           <article class="card div-card">
-            <div class="div-body">
+            <div class="relative overflow-hidden h-[280px]">
+				<img
+					src="https://images.pexels.com/photos/4144179/pexels-photo-4144179.jpeg"
+					class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+				/>
+			</div>
+			<div class="div-body">
               <div class="tag-row">
-                <span class="tag">Track 03 &bull; Spatial Computing</span>
-                <span class="duration">3-Day / 30-Hr VAC</span>
+                <span class="tag">Spatial Computing</span>
+                <span class="duration">60-Hr VAC</span>
               </div>
               <h3>AR/VR Design Solutions &amp; 3D Prototyping</h3>
               <p>Hands-on creation of interactive Augmented and Virtual Reality simulations for industrial training, architecture, and product visualization.</p>
@@ -497,17 +499,23 @@
                 <li><span class="check">&#10003;</span><span><strong>Outcome:</strong> Functional Interactive AR/VR Prototype Deployed on Device.</span></li>
               </ul>
             </div>
-            <div class="div-foot">
+           <!-- <div class="div-foot">
               <span style="font-size: 0.82rem; font-weight: 600;">CS, VisCom, Design &amp; Engineering</span>
               <a href="https://wa.me/919566358805?text=Hi%209%20Degree%20South%20Labs,%20please%20share%20the%20AR/VR%20Design%20syllabus." target="_blank" rel="noopener" class="btn btn-primary">Request Syllabus</a>
-            </div>
+            </div>-->
           </article>
 
           <article class="card div-card">
+			<div class="relative overflow-hidden h-[280px]">
+				<img
+					src="https://images.pexels.com/photos/7693699/pexels-photo-7693699.jpeg"
+					class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+				/>
+			</div>
             <div class="div-body">
               <div class="tag-row">
-                <span class="tag">Track 04 &bull; Enterprise AI &amp; BI</span>
-                <span class="duration">30-Hr NAAC VAC</span>
+                <span class="tag">Enterprise AI &amp; BI</span>
+                <span class="duration">30-Hr VAC</span>
               </div>
               <h3>Business Analytics, AI &amp; Digital Communication</h3>
               <p>Practical industry tracks tailored for Commerce, Management, Mathematics, and Language streams using modern BI and AI workflows.</p>
@@ -516,10 +524,10 @@
                 <li><span class="check">&#10003;</span><span><strong>Outcome:</strong> Live Business Dashboard or Corporate Communication Portfolio.</span></li>
               </ul>
             </div>
-            <div class="div-foot">
+            <!--<div class="div-foot">
               <span style="font-size: 0.82rem; font-weight: 600;">BBA, B.Com, M.Com, Maths &amp; Arts</span>
               <a href="https://wa.me/919566358805?text=Hi%209%20Degree%20South%20Labs,%20please%20share%20the%20Business%20Analytics%20%26%20AI%20syllabus." target="_blank" rel="noopener" class="btn btn-primary">Request Syllabus</a>
-            </div>
+            </div>-->
           </article>
         </div>
        
@@ -528,17 +536,101 @@
 	
   </section>
   
+ <script>
+  lucide.createIcons();
+</script>
   
+
+
+
   
+
 
     
-  </main>
 
-  <footer>
+ 
+  
+<!-- CTA -->
+ 
+    
+ <section class="py-32 text-white bg-[var(--bg-cta)]">
+
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+      <p class="uppercase tracking-[0.2em] text-sm text-white/40 mb-5">
+        Connect
+      </p>
+<h2 class="text-4xl md:text-6xl leading-[1.05] tracking-tight font-semibold text-white mb-8">
+
+      Design your <span class="text-[#777777]">Experience</span> now
+     
+    </h2>
+      <p class="text-lg text-white/60 max-w-2xl mx-auto mb-10">
+          We partner with institutions, startups, organizations,
+          and communities to create meaningful experiential programs.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+
+          <button class="px-8 py-4 rounded-full bg-white text-black font-medium hover:bg-neutral-200 transition" onclick="openModal()">
+            Connect Now!
+          </button>
+
+         
+        </div>
+
+    </div>
+	
+  </section>
+    
+ <!-- Overlay -->
+<div id="modal"
+  class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden items-center justify-center z-50 px-4">
+
+  <!-- Modal Box -->
+  <div class="bg-white w-full max-w-lg rounded-2xl p-6 md:p-8 relative">
+
+    <!-- Close Button -->
+    <button onclick="closeModal()"
+      class="absolute top-4 right-4 text-gray-400 hover:text-black text-xl">
+      ×
+    </button>
+  
+
+    <!-- FORM -->
+    <form id="enquiryForm" class="space-y-5 text-black">
+
+	  <label class="text-2xl text-black font-serif mb-2">Connect With Us</label>
+	  
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you">
+
+      <input type="text" name="name" placeholder="Organization/Individual Name"
+        class="w-full border-b border-gray-300 py-2 outline-none" required>
+
+      <input type="text" name="contact" placeholder="Email or Phone"
+        class="w-full border-b border-gray-300 py-2 outline-none" required>
+
+		
+     
+  
+
+      <button type="button" onclick="handleSubmit()"
+        class="w-full bg-black text-white py-2 rounded-full hover:opacity-80 transition mt-6">
+        Share
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
+ <footer class="bg-white text-black">
         <div class="container">
       <div class="foot-flex">
         <div>
-          <strong style="color: #f4f4f5; font-size: 1.05rem;">9° South</strong> &mdash; Explore. Experience. Evolve.
+	
+          <strong style="font-size: 1.05rem;">9° South</strong> | Experience-led Learning Partner
         </div>
         <div class="foot-links">
           
@@ -549,7 +641,7 @@
 
       <div class="legal-note">
         <span>&copy; 2026 9° South (9° South Labs &bull; 9° South Immersions &bull; 9° South Retreats). All rights reserved.</span>
-        <span>A Unit of <strong style="color: #f4f4f5;">D Global Enterprise</strong> (MSME Registered &bull; Coimbatore, Tamil Nadu)</span>
+        <span>A Unit of <strong>D Global Enterprise</strong> (MSME Registered &bull; Coimbatore, Tamil Nadu)</span>
       </div>
  </div>
   </footer>
