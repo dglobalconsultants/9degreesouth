@@ -367,7 +367,7 @@ width:50%;
        <!-- Secondary CTA: Book a Slot / Check Calendar -->
       <button 
         type="button"
-        onclick="openModal1()" 
+        onclick="openModal2()" 
         class="px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 border border-white/30 text-white md:bg-white/90 md:hover:bg-white md:text-[#0B192C] md:border-white font-semibold backdrop-blur-sm transition cursor-pointer"
       >
         Book a Discovery Slot →
@@ -599,7 +599,7 @@ width:50%;
 
     <button 
       type="button"
-      onclick="openModal()" 
+      onclick="openModal2()" 
       class="px-9 py-4 rounded-full bg-[#0B192C] text-white font-semibold hover:bg-blue-900 shadow-md transition cursor-pointer"
     >
       Connect Now! →
@@ -787,6 +787,48 @@ width:50%;
   </div>
 </div>
 
+<!-- Overlay -->
+<div id="connectModal"
+  class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden items-center justify-center z-50 px-4">
+
+  <!-- Modal Box -->
+  <div class="bg-white w-full max-w-lg rounded-2xl p-6 md:p-8 relative">
+
+    <!-- Close Button -->
+    <button onclick="closeModal2()"
+      class="absolute top-4 right-4 text-gray-400 hover:text-black text-xl">
+      ×
+    </button>
+  
+
+    <!-- FORM -->
+    <form id="enquiryForm" class="space-y-5 text-black">
+
+	  <label class="text-2xl text-black font-serif mb-2">Connect With Us</label>
+	  
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you">
+
+      <input type="text" name="name" placeholder="Organization/Individual Name"
+        class="w-full border-b border-gray-300 py-2 outline-none" required>
+
+      <input type="text" name="contact" placeholder="Email or Phone"
+        class="w-full border-b border-gray-300 py-2 outline-none" required>
+
+		
+     
+  
+
+      <button type="button" onclick="handleSubmit()"
+        class="w-full bg-black text-white py-2 rounded-full hover:opacity-80 transition mt-6">
+        Share
+      </button>
+
+    </form>
+
+  </div>
+</div>
+
 <script>
 function openModal1() {
   const modal = document.getElementById("contactModal");
@@ -805,6 +847,22 @@ document.getElementById("contactModal").addEventListener("click", function(e) {
   if (e.target === this) closeModal1();
 });
 
+function openModal2() {
+  const modal = document.getElementById("connectModal");
+  modal.classList.remove("hidden");
+  modal.classList.add("flex");
+}
+
+function closeModal2() {
+  const modal = document.getElementById("connectModal");
+  modal.classList.add("hidden");
+  modal.classList.remove("flex");
+}
+
+// Close on outside click
+document.getElementById("connectModal").addEventListener("click", function(e) {
+  if (e.target === this) closeModal2();
+});
 
 function handleSubmit() {
   const form = document.getElementById("enquiryForm");
